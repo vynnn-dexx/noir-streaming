@@ -1,0 +1,2 @@
+export type Movie = {id:string; title:string; url:string; poster:string; year:string; rating:string; quality:string; duration:string; genres:string[]; type:'Movie'|'Series'; synopsis:string;};
+export type WatchEntry = Movie & {watchedAt:number; progress:number;deviceId?:string;};
